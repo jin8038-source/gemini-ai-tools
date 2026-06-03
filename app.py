@@ -53,7 +53,7 @@ def stream_response(prompt: str, temperature: float = 0.7):
     client = genai.Client(api_key=get_api_key())
     config = types.GenerateContentConfig(temperature=temperature)
     for chunk in client.models.generate_content_stream(
-        model="gemini-2.0-flash",
+        model="gemini-2.5-flash",
         contents=prompt,
         config=config,
     ):
